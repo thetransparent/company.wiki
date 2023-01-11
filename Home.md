@@ -1,0 +1,1 @@
+The original development Wiki for The Transparent Company was [burnzero.com](burnzero.com). This new Wiki will be used for the sole purpose of developing the ideas surrounding [The Transparent Company](http://thetransparent.company/).
